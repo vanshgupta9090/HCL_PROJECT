@@ -1,0 +1,14 @@
+Data dictionary
+expense_id: unique transaction identifier
+expense_date: date of transaction (YYYY-MM-DD)
+description: short transaction description
+amount: positive transaction amount in INR
+transaction_type: EXPENSE or REFUND
+payment_method: UPI, CARD or CASH
+category: assigned by Python (Food, Transport, Utilities, Shopping, Health, Entertainment, Fitness, Uncategorised)
+
+Business rules
+- Amount is stored as a positive number.
+- Refunds are subtracted from expenses when calculating net spending.
+- Unmatched descriptions are assigned to Uncategorised.
+- A transaction belongs to the month of its expense_date.
